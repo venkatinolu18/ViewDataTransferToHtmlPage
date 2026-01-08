@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Register - My Website{% endblock %}
+
+{% block content %}
+<h2>Welcome to the Register Page</h2>
+<p>This is the register page content.</p>
+<div class="row" style="text-align: center;color:red;background-color: yellow;">
+    <div class="col-sm-12">
+        <h1>
+            Employee Registration
+        </h1>
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm-3"></div>
+    <div class="col-sm-3">Name:</div>
+    <div class="col-sm-3">
+        <input type="text" value="{{ Name }}" class="form-control" />
+    </div>    
+    <div class="col-sm-3"></div>
+</div>
+<div class="row">
+    <div class="col-sm-3"></div>
+    <div class="col-sm-3">Gender:</div>
+    <div class="col-sm-3">
+        <input type="text" value="{{ Gender }}" class="form-control" />
+    </div>
+    <div class="col-sm-3"></div>    
+</div>
+<div class="row">
+    <div class="col-sm-3"></div>
+    <div class="col-sm-3">Salary:</div>
+    <div class="col-sm-3">
+        <input type="text" value="{{ Salary }}" class="form-control" />
+    </div>
+    <div class="col-sm-3"></div>
+</div>
+<div class="row">
+    <div class="col-sm-3"></div>
+    <div class="col-sm-3">Position:</div>
+    <div class="col-sm-3">
+        <input type="text" value="{{ Position }}" class="form-control" />
+    </div>
+    <div class="col-sm-3"></div>    
+</div>
+{% endblock %}

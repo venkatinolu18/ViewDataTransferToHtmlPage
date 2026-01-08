@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Home - My Website{% endblock %}
+
+{% block content %}
+    <h2>Welcome to the Home Page</h2>
+    <p>This is the home page content.</p>
+    <div>
+        <h3>{{ Title }}</h3>    
+        <table border="1" class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Gender</th>
+                    <th>Salary</th>
+                    <th>Position</th>
+                </tr>   
+            </thead>    
+            <tbody>
+                {% for emp in Employees %}
+                <tr>
+                    <td>{{ emp.Name }}</td>                
+                    <td>{{ emp.Gender }}</td>
+                    <td>{{ emp.Salary }}</td>
+                    <td>{{ emp.Position }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{% endblock %}
