@@ -3,10 +3,9 @@
 {% block title %}Home - My Website{% endblock %}
 
 {% block content %}
-    <h2>Welcome to the Home Page</h2>
-    <p>This is the home page content.</p>
     <div>
-        <h3>{{ Title }}</h3>    
+        <h3>{{ Title }}</h3>   
+        <h4>{{ Message }}</h4>         
         <table border="1" class="table table-bordered">
             <thead>
                 <tr>
@@ -15,7 +14,39 @@
                     <th>Salary</th>
                     <th>Position</th>
                 </tr>   
-            </thead>    
+            </thead> 
+            <!-- <tbody>
+                <tr>
+                    <td>{{Employees.0.Name}}</td>
+                    <td>{{Employees.0.Gender}}</td>
+                    <td>{{Employees.0.Salary}}</td>
+                    <td>{{Employees.0.Position}}</td>
+                </tr>
+                <tr>
+                    <td>{{Employees.1.Name}}</td>
+                    <td>{{Employees.1.Gender}}</td>
+                    <td>{{Employees.1.Salary}}</td>
+                    <td>{{Employees.1.Position}}</td>
+                </tr>
+                <tr>
+                    <td>{{Employees.2.Name}}</td>
+                    <td>{{Employees.2.Gender}}</td>
+                    <td>{{Employees.2.Salary}}</td>
+                    <td>{{Employees.2.Position}}</td>
+                </tr>
+                <tr>
+                    <td>{{Employees.3.Name}}</td>
+                    <td>{{Employees.3.Gender}}</td>
+                    <td>{{Employees.3.Salary}}</td>
+                    <td>{{Employees.3.Position}}</td>
+                </tr>
+                <tr>
+                    <td>{{Employees.4.Name}}</td>
+                    <td>{{Employees.4.Gender}}</td>
+                    <td>{{Employees.4.Salary}}</td>
+                    <td>{{Employees.4.Position}}</td>
+                </tr>
+            </tbody>    -->
             <tbody>
                 {% for emp in Employees %}
                 <tr>

@@ -4,6 +4,7 @@ from django.shortcuts import render
 def home(request):
     Details = {
         'Title': 'Employee Details',
+        'Message': 'Welcome to the Employee Portal',
         'Employees' : [
             {'Name': 'Alice', 'Gender' : 'Male', 'Salary': 50000, 'Position': 'Developer'},
             {'Name': 'Bob', 'Gender' : 'Male', 'Salary': 45000, 'Position': 'Designer'},
